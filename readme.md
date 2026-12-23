@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-- 💼 Software Engineer at **KFinTech**, with 2+ years of experience.
+- 💼 Software Engineer at **KFinTech**, with 3+ years of experience.
 - 🌐 Experienced in building full-stack applications using the MERN stack.
 - ⚙️ Backend engineering with Go, PostgreSQL, Redis, and Kafka.
 - 🏗️ Interested in system design, scalable APIs, and distributed systems.
